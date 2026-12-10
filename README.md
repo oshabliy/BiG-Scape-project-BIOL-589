@@ -30,15 +30,15 @@ The similarity networks can also be imported into Cytoscape for further visualiz
 ## Repository Guide
 
 ### Quick Trial Run
-The Trial input data folder contains antiSMASH-generated GenBank (.gbk) files from two genomes. Feel free to use them to test BiG-SCAPE yourself!
+The `Trial input data` folder contains antiSMASH-generated GenBank (.gbk) files from two genomes. Feel free to use them to test BiG-SCAPE yourself!
 
 ### Jupyter Notebook
-The notebooks folder contains the complete analysis workflow, including installation, commands, troubleshooting, and results. Both .ipynb and .html versions are provided for convenience.
+The `notebooks` folder contains the complete analysis workflow, including installation, commands, troubleshooting, and results. Both .ipynb and .html versions are provided for convenience.
 
 ### Slurm Scripts
 
-The scripts folder contains the Slurm script used to run BiG-SCAPE on WSU's Kamiak HPC cluster.
+The `scripts` folder contains the Slurm script used to run BiG-SCAPE on WSU's Kamiak HPC cluster.
 
 ### Figures
-The figures folder contains BGC similarity network visualizations generated using Cytoscape.
+The  `figures` folder contains BGC similarity network visualizations generated using Cytoscape.
 
