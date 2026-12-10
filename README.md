@@ -30,7 +30,7 @@ The similarity networks can also be imported into Cytoscape for further visualiz
 ## Repository Guide
 
 ### Quick Trial Run
-The `3_160` and `4_253` folders contains antiSMASH-generated GenBank (.gbk) files from two genomes. Feel free to use them to test BiG-SCAPE yourself!
+The `Trial input data` folder contains antiSMASH-generated GenBank (.gbk) files from two genomes. Feel free to use them to test BiG-SCAPE yourself!
 
 ### Jupyter Notebook
 The `notebooks` folder contains the complete analysis workflow, including installation, commands, troubleshooting, and results. Both .ipynb and .html versions are provided for convenience.
