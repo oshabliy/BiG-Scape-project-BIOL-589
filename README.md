@@ -1,6 +1,6 @@
 # BiG-Scape-project-BIOL-589
 GitHub repo for the independent project in BIOL_589
-BiG-SCAPE Analysis | BIOL 589
+BiG-SCAPE Analysis | BIOL 589 
 
 ## Project Overview
 This project focuses on comparing biosynthetic gene clusters (BGCs) across different genera of endophytic Actinobacteria using BiG-SCAPE (Biosynthetic Gene Similarity Clustering and Prospecting Engine).
