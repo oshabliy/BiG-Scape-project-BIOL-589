@@ -17,6 +17,11 @@ BiG-SCAPE was used to compare BGCs based on their biosynthetic domain content, s
 The analysis used a distance cutoff of 0.3, with singleton BGCs included. Additional runs explored different clustering parameters and comparisons with known BGCs from the MIBiG database.
 The complete workflow, including installation, configuration, Slurm job submission, commands, troubleshooting, and results, is documented in the accompanying Jupyter notebook / HTML export.
 
+### What are singleton BGCs?
+
+Singletons are BGCs that don't group with any other BGCs at the selected cutoff of 0.3. This doesn't necessarily mean they're unique, just that no other BGCs in the dataset are similar enough to form a cluster with them. I included singletons so that all detected BGCs would be represented in the analysis.
+
+
 ## Output
 BiG-SCAPE generates several types of output files, including:
 * `.network` — BGC similarity networks.
@@ -41,4 +46,11 @@ The `scripts` folder contains the Slurm script used to run BiG-SCAPE on WSU's Ka
 
 ### Figures
 The  `figures` folder contains BGC similarity network visualizations generated using Cytoscape.
+
+#### How to interpret the BGC similarity network
+
+- **Nodes (circles)** represent individual BGCs.
+- **Edges (connecting lines)** indicate similarities between BGCs at the selected distance cutoff of 0.3.
+- **Connected groups of nodes** represent BGCs with related biosynthetic features.
+- **Isolated nodes (singletons)** represent BGCs without connections to other BGCs at this cutoff, when included in the visualization.
 
